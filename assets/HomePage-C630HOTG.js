@@ -1,1 +1,0 @@
-import{c as d,H as f}from"./home-C14y7qN2.js";import"./about-hFlrwFyx.js";import"./clubs-B--JmN6R.js";import"./coaches-Cbtm5RsG.js";import"./feds-Bkicjc6j.js";import"./players-D-OHKLhA.js";import"./stats-DPWW6VTO.js";import"./results-Bj9PXhVG.js";export{d as clientLoader,f as default};
