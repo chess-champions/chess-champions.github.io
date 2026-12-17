@@ -993,7 +993,6 @@
 /players/14116995/
 /players/14117258/
 /players/14117479/
-/players/14117509/
 /players/14117665/
 /players/14117908/
 /players/14118483/
