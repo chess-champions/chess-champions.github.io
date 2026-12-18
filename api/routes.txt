@@ -928,6 +928,7 @@
 /feds/ZHY/
 /players/-1014363150/
 /players/-1491082674/
+/players/-319195980/
 /players/-771624924/
 /players/14100010/
 /players/14100150/
@@ -977,6 +978,7 @@
 /players/14113414/
 /players/14114038/
 /players/14114224/
+/players/14114330/
 /players/14114500/
 /players/14114550/
 /players/14115220/
