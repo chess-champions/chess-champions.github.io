@@ -627,6 +627,7 @@
 /clubs/1127157553/
 /clubs/1138091093/
 /clubs/1146348856/
+/clubs/1151877041/
 /clubs/1152719131/
 /clubs/1185104252/
 /clubs/1204970894/
@@ -684,6 +685,7 @@
 /clubs/1916950855/
 /clubs/1924359351/
 /clubs/1933528824/
+/clubs/1933781388/
 /clubs/1942192569/
 /clubs/1976828826/
 /clubs/1978314570/
@@ -702,6 +704,7 @@
 /coaches/-1457226171/
 /coaches/-1504710438/
 /coaches/-1519397477/
+/coaches/-1568328248/
 /coaches/-1578473390/
 /coaches/-1580452929/
 /coaches/-1597248570/
@@ -725,7 +728,6 @@
 /coaches/-2036986593/
 /coaches/-2044225721/
 /coaches/-2123896950/
-/coaches/-2129138262/
 /coaches/-215704146/
 /coaches/-226432678/
 /coaches/-249607852/
@@ -733,8 +735,6 @@
 /coaches/-406644032/
 /coaches/-431775497/
 /coaches/-443175260/
-/coaches/-469892391/
-/coaches/-477558709/
 /coaches/-496799432/
 /coaches/-505620347/
 /coaches/-527112708/
@@ -824,6 +824,7 @@
 /coaches/14117517/
 /coaches/14117614/
 /coaches/14117665/
+/coaches/14117908/
 /coaches/14118513/
 /coaches/14118610/
 /coaches/14119463/
@@ -840,6 +841,7 @@
 /coaches/14126133/
 /coaches/14128365/
 /coaches/14128632/
+/coaches/14128748/
 /coaches/14130173/
 /coaches/14131129/
 /coaches/14131153/
@@ -856,8 +858,10 @@
 /coaches/14138794/
 /coaches/14138891/
 /coaches/14140810/
+/coaches/14142074/
 /coaches/14142376/
 /coaches/14143950/
+/coaches/14145928/
 /coaches/14146622/
 /coaches/14148420/
 /coaches/14149095/
@@ -899,6 +903,7 @@
 /coaches/34191755/
 /coaches/34193537/
 /coaches/4156781/
+/coaches/447000660/
 /coaches/529007780/
 /feds/ARC/
 /feds/CHK/
